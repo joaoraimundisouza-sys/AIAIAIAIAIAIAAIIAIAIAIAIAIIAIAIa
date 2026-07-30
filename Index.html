@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universo da Inteligência Artificial</title>
+    <style>
+        /* Estilos Gerais */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #0b0f19;
+            color: #e2e8f0;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho / Navegação */
+        header {
+            background-color: #111827;
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid #1f2937;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: #6366f1;
+        }
+
+        nav a {
+            color: #9ca3af;
+            text-decoration: none;
+            margin-left: 1.5rem;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #6366f1;
+        }
+
+        /* Seção Principal (Hero) */
+        .hero {
+            text-align: center;
+            padding: 5rem 1rem;
+            background: linear-gradient(180deg, #0b0f19 0%, #111827 100%);
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #ffffff;
+        }
+
+        .hero h1 span {
+            color: #6366f1;
+        }
+
+        .hero p {
+            font-size: 1.2rem;
+            color: #9ca3af;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+        }
+
+        .btn {
+            background-color: #6366f1;
+            color: #fff;
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #4f46e5;
+        }
+
+        /* Seção de Cards (Recursos) */
+        .features {
+            max-width: 1100px;
+            margin: 4rem auto;
+            padding: 0 1rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .card {
+            background-color: #1f2937;
+            padding: 2rem;
+            border-radius: 12px;
+            border: 1px solid #374151;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #6366f1;
+        }
+
+        .card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 1rem;
+            color: #818cf8;
+        }
+
+        .card p {
+            color: #d1d5db;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: #111827;
+            border-top: 1px solid #1f2937;
+            color: #6b7280;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Mundo.IA</div>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#conceito">O que é?</a>
+            <a href="#aplicacoes">Aplicações</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <h1>O Futuro É Agora com <span>Inteligência Artificial</span></h1>
+        <p>Explore como os algoritmos e o aprendizado de máquina estão redefinindo a tecnologia, a inovação e o nosso dia a dia.</p>
+        <a href="#conceito" class="btn">Saiba Mais</a>
+    </section>
+
+    <section class="features" id="conceito">
+        <div class="card">
+            <h3>🤖 O que é IA?</h3>
+            <p>Inteligência Artificial é a capacidade de sistemas computacionais simularem o raciocínio, aprendizado e tomada de decisão humanos através de algoritmos complexos.</p>
+        </div>
+
+        <div class="card" id="aplicacoes">
+            <h3>🚀 Aprendizado de Máquina</h3>
+            <p>Conhecido como *Machine Learning*, permite que computadores aprendam com dados e melhorem seu desempenho com o tempo, sem serem explicitamente programados para cada tarefa.</p>
+        </div>
+
+        <div class="card">
+            <h3>💡 Impacto no Cotidiano</h3>
+            <p>Desde assistentes virtuais até diagnósticos médicos avançados, a IA já está integrada em diversos setores promovendo avanços rápidos e automatizações inteligentes.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 - Desenvolvido para estudos sobre Inteligência Artificial.</p>
+    </footer>
+
+</body>
+</html>
